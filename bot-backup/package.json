@@ -1,5 +1,5 @@
 {
-  "name": "sql-dumper",
+  "name": "sql-dumper-by-magneto",
   "version": "1.0.0",
   "main": "index.js",
   "devDependencies": {
